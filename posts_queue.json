@@ -118,10 +118,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/OOP-Session-01-Assigment/Study_Guide/OOP_Session01_Deep_Dive.html",
       "image_filename": "day06_oop_encapsulation.png",
       "image_prompt": "Inline Struct allocation inside a Heap Class for CPU Cache Locality and IL get_Item Indexers.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "من أشهر الجمل غير الدقيقة في الدوت نت هي إن الـ Struct بيتخزن دايماً في الـ Stack. الحقيقة إن مكان تخزينه في الميموري بيتحدد حسب هو متعرف فين بالظبط!\n⠀\nفي مشروع نظام الشحن الذكي SmartDelivery، صممت عنوان التوصيل DeliveryAddress كـ struct وحطيته كخاصية جوه كلاس الشحنة Shipment.\n⠀\nلما كائن الشحنة بيتحجز في الـ Heap، بيانات الـ Struct اللي جواه مش بتروح للـ Stack؛ هي بتتخزن بشكل متصل Inline جوه نفس كتلة الذاكرة بتاعة الشحنة في الـ Heap!\n⠀\nالميزة الهندسية الكبيرة هنا هي سرعة قراءة المعالج للبيانات اللي بنسميها CPU Cache Locality، لأن البروسيسور بيقرأ بيانات الشحنة والعنوان مع بعض في خطوة واحدة متصلة من غير ما يضطر يقفز ورا مؤشر تاني في مكان بعيد في الذاكرة.\n⠀\nالكود الكامل للجزء الأول من مشروع الشحن مع الشرح التفاعلي في الروابط دي:",
       "english_text": "",
-      "hashtags": "#DotNet #CSharp #OOP #PerformanceEngineering #CLR"
+      "hashtags": "#DotNet #CSharp #OOP #PerformanceEngineering #CLR",
+      "published_at": "2026-11-28T23:29:44",
+      "linkedin_post_id": "urn:li:share:7532556364833890304"
     },
     {
       "seq": 7,
