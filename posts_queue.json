@@ -139,10 +139,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/OOP-Session-03-Assigment/Study_Guide/OOP_Session03_04_Dispatch_&_SOLID_Deep_Dive.html",
       "image_filename": "day08_inheritance_polymorphism.png",
       "image_prompt": "CLR MethodTable VTable slot dispatch and JIT Devirtualization on sealed classes in C#.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "لما بنحط أنواع شحنات مختلفة (عادية وسريعة ودولية) جوه مصفوفة واحدة من نوع الكلاس الأب Shipment وننادي دالة virtual، الـ CLR بيعرف الدالة الصح وقت التشغيل عن طريق جدول الدوال الافتراضية VTable الخاص بكل كلاس.\n⠀\nالنقطة المهمة هنا هي إن البحث في جدول الـ VTable وقت التشغيل بياخد خطوة غير مباشرة في الميموري، وبيمنع مترجم الـ JIT في أوقات كتير إنه يعمل تحسين دمج الكود Method Inlining.\n⠀\nعشان كده في مشروع الشحن SmartDelivery، لما قفلت الكلاسات النهائية اللي مش محتاجة وراثة تانية باستخدام الكلمة المفتاحية sealed (زي كلاس CompletedShipment)، ده بيدي ضمان لمترجم الـ JIT إنه يعمل عملية اسمها Devirtualization.\n⠀\nبمعنى إنه بيحول الاستدعاء الافتراضي لاستدعاء مباشر وسريع جداً لأنه متأكد وقت الترجمة إن مفيش أي كلاس ابن هيعدل الدالة دي بعده!\n⠀\nكود المشروع مع الدليل التفاعلي لتشريح الـ VTable في الروابط دي:",
       "english_text": "",
-      "hashtags": "#CSharp #DotNet #JIT #OOP #Performance #Backend"
+      "hashtags": "#CSharp #DotNet #JIT #OOP #Performance #Backend",
+      "published_at": "2026-11-30T20:40:34",
+      "linkedin_post_id": "urn:li:share:7533238566647267328"
     },
     {
       "seq": 8,
