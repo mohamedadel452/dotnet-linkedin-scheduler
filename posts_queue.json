@@ -160,10 +160,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/OOP-Session-04-Assigment/Study_Guide/OOP_Session04_Deep_Dive.html",
       "image_filename": "day09_abstraction_operators.png",
       "image_prompt": "Abstract Class fixed VTable slot vs Interface Virtual Stub Dispatch in SmartDelivery.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "بعيداً عن المقارنة النظرية المعتادة بين الكلاس المجرد Abstract Class والواجهة Interface، فيه فرق هندسي ممتع جداً في طريقة استدعاء الدوال في الاتنين تحت السطح جوه الـ CLR طبقته في مشروع الشحن.\n⠀\nلأن لغة C# بتسمح بوراثة كلاس أب واحد بس زي Shipment، فترتيب دوال الأب جوه جدول الـ VTable بيكون في مكان ثابت ومعروف من وقت الترجمة لكل الكلاسات الوارثة منه.\n⠀\nلكن لما كلاس زي الشحنة الدولية InternationalShipment يطبق أكتر من واجهة في نفس الوقت زي ITrackable للتتبع و IInsurable للتأمين، ترتيب الدوال دي في الميموري بيختلف من كلاس للتاني!\n⠀\nوهنا الـ CLR بيستخدم آلية ذكية اسمها Virtual Stub Dispatch عشان يوصل لعنوان الدالة الصح وقت التشغيل بسرعة مع الحفاظ على فك الارتباط بين الكلاسات.\n⠀\nتقسيمة الملفات في المشروع مع الدليل التفاعلي في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SoftwareArchitecture #CSharp #DotNet #OOP #CleanArchitecture"
+      "hashtags": "#SoftwareArchitecture #CSharp #DotNet #OOP #CleanArchitecture",
+      "published_at": "2026-12-05T02:33:27",
+      "linkedin_post_id": "urn:li:share:7534776926528294912"
     },
     {
       "seq": 9,
