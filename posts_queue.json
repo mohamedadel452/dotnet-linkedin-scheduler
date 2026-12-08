@@ -181,10 +181,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/OOP-Session-05-Assigment/Study_Guide/OOP_Session05_Deep_Dive.html",
       "image_filename": "day10_interfaces_solid.png",
       "image_prompt": "MemberwiseClone bitwise copy vs DeepCopy, Partial Methods IL stripping, and Static Extension Methods.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "وأنا بقفل المرحلة الأخيرة من مشروع الشحن SmartDelivery، طبقت ثلاث تفاصيل في لغة C# سلوكهم تحت السطح مهم جداً لأي مبرمج:\n⠀\nأولاً: دالة MemberwiseClone بتعمل نسخ سريع للبايتات في الـ Heap من غير ما تنادي أي Constructor خالص، وخطورتها إن أي كلاس فرعي جوه الشحنة زي العنوان بيتنسخ مؤشره بس، فلازم تبني DeepCopy صريح عشان الشحنتين ميعدلوش في عنوان بعض بالغلط.\n⠀\nثانياً: الدوال الجزئية Partial Methods اللي استخدمتها لفصل كود التتبع في ملف مستقل؛ لو مفيش ملف تاني كتب كود تنفيذ للدالة دي، المترجم بيمسح الدالة وبيمسح كل سطور ندائها من ملف الـ IL نهائياً بتكلفة صفرية وقت التشغيل.\n⠀\nثالثاً: دوال التوسيع Extension Methods زي دالة GetSummary؛ لو المتغير الأصلي قيمته null وناديت الدالة عليه، سطر النداء نفسه مش بيرمي استثناء NullReferenceException لأن المترجم بيحولها في الحقيقة لدالة static عادية!\n⠀\nالكود الكامل للمشروع مع الشرح التفاعلي في الروابط دي:",
       "english_text": "",
-      "hashtags": "#CSharp #DotNet #CLR #CleanCode #SoftwareEngineering"
+      "hashtags": "#CSharp #DotNet #CLR #CleanCode #SoftwareEngineering",
+      "published_at": "2026-12-08T05:57:21",
+      "linkedin_post_id": "urn:li:share:7535915398710542336"
     },
     {
       "seq": 10,
