@@ -202,10 +202,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Advanced-CSharp-01/Study_Guide/Generics_Deep_Part1_Core.html",
       "image_filename": "day11_generics_cache.png",
       "image_prompt": "CLR Generics Reification vs Reference Type Native Code Sharing and Generic Cache with TTL.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "الـ Generics في بيئة الدوت نت مش مجرد فحص وقت الترجمة بس، بل الـ CLR بيحتفظ بمعلومات النوع الحقيقي لحد وقت التشغيل فيما يعرف بـ Reification. طب إزاي مترجم الـ JIT بيوازن هنا بين السرعة وحجم الميموري؟\n⠀\nمع أنواع القيم Value Types زي الأرقام، الـ JIT بيولد كود آلة مخصص لكل نوع على مقاس حجمه بالبايت بالظبط، فبيقضي على الـ Boxing تماماً.\n⠀\nأما مع كل الأنواع المرجعية Reference Types زي النصوص والكلاسات، الـ JIT بيشارك نفس كود الآلة المترجم بينهم كلهم لأن حجم أي مؤشر في الميموري ثابت (8 بايت)، وده بيمنع تضخم الكود في الذاكرة!\n⠀\nوتريكة تانية مهمة جداً: لو عرفت متغير static جوه كلاس Generic، المتغير ده مش بيكون مشترك بين كل الأنواع؛ الـ CLR بيعمل نسخة static منفصلة ومستقلة لكل نوع تستخدمه مع الكلاس!\n⠀\nطبقت المفاهيم دي مع بناء محرك تخزين مؤقت Cache بيدعم وقت انتهاء الصلاحية TTL في الروابط دي:",
       "english_text": "",
-      "hashtags": "#AdvancedCSharp #DotNet #Generics #JIT #Caching #Backend"
+      "hashtags": "#AdvancedCSharp #DotNet #Generics #JIT #Caching #Backend",
+      "published_at": "2026-12-10T21:58:33",
+      "linkedin_post_id": "urn:li:share:7536882072284561408"
     },
     {
       "seq": 11,
