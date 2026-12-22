@@ -604,6 +604,26 @@
       "arabic_text": "في نظام الـ Dependency Injection داخل الدوت نت، اختيار عمر الخدمة Lifetime مش تفصيلة شكلية، بل غلطة واحدة فيه ممكن تسبب تداخل بيانات بين المستخدمين في بيئة الإنتاج!\n⠀\nالفرق السريع بين الأعمار الثلاثة:\n• خدمة Transient: نسخة جديدة تماماً مع كل مرة يتم طلبها.\n• خدمة Scoped: نسخة واحدة ثابتة طول عمر طلب الـ HTTP الواحد (وده المكان الطبيعي لـ DbContext).\n• خدمة Singleton: نسخة واحدة بس طول ما التطبيق شغال على السيرفر.\n⠀\nالفخ الخطير هنا اسمه Captive Dependency: لو حقنت خدمة Scoped (زي DbContext) جوه خدمة Singleton، النسخة الـ Scoped هتتأسّر وتعيش طول عمر السيرفر وتتشترك بين كل المستخدمين في نفس الوقت فتضرب أخطاء تزامن خطيرة!\n⠀\nالقاعدة الذهبية: عمر الخدمة اللي بتستقبل الحقن مينفعش أبداً يكون أطول من عمر الخدمة اللي بتتحقن جواها.\n⠀\nالشرح التفاعلي الكامل لـ SOLID وأعمار الـ Dependency Injection في الروابط دي:",
       "english_text": "",
       "hashtags": "#DotNet #DependencyInjection #SOLID #CleanCode #AspNetCore #SelfStudy"
+    },
+    {
+      "seq": 30,
+      "day": 30,
+      "category": "course",
+      "slot": "evening",
+      "slot_label": "📅 مجدول: 2027-02-08T20:00",
+      "scheduled_at": "2027-02-08T20:00",
+      "auto_publish": true,
+      "id": "post-30-linq-session01-deferred-execution-and-ordering",
+      "module": "LINQ • Session 01",
+      "title": "خفايا الـ LINQ في C#: فخ الـ Deferred Execution، وفرق dynamic عن var، وغلطة OrderBy المكررة",
+      "repo_url": "https://github.com/mohamedadel452/LINQ-Session-01",
+      "live_guide_url": "https://mohamedadel452.github.io/LINQ-Session-01/Study_Guide/00-index.html",
+      "image_filename": "post30_linq_deferred_execution.png",
+      "image_prompt": "LINQ Deferred Execution vs Immediate Execution, Anonymous Types & OrderBy/ThenBy in C#.",
+      "status": "pending",
+      "arabic_text": "وأنا ببدأ في موديول الـ LINQ في الدوت نت، ركزت على ثلاث تفاصيل تحت السطح بتفرق جداً بين كود سريع وكود بيضرب الأداء من غير ما تاخد بالك:\n⠀\nأولاً فخ الـ Deferred Execution: لما تكتب استعلام بـ Where أو Select، الاستعلام مش بيتنفذ في السطر ده خالص؛ هو بس بيبني خطة التنفيذ، وبيتكرر تنفيذه بالكامل في كل مرة تلف عليه أو تنادي Count!\n⠀\nلو هتستخدم النتيجة أكتر من مرة، لازم تحولها فوراً لـ List مرة واحدة عشان متضربش الداتابيز أو الذاكرة مرتين.\n⠀\nثانياً الفرق الجوهري بين var و dynamic: كلمة var بيحسمها المترجم وقت الترجمة بنفس سرعة النوع الصريح، أما dynamic فبيأجل الفحص لوقت التشغيل عبر الـ DLR وده بيكلف أداء وممكن يرمي أخطاء وقت التشغيل.\n⠀\nثالثاً غلطة مشهورة في الترتيب: استدعاء OrderBy مرتين ورا بعض بيمسح الترتيب الأول تماماً! الترتيب الثانوي الصحيح لازم يكون بـ ThenBy بعد OrderBy.\n⠀\nالدليل التفاعلي الكامل للسيشن الأولى في الـ LINQ (7 وحدات وتمارين) في الروابط دي:",
+      "english_text": "",
+      "hashtags": "#LINQ #CSharp #DotNet #Performance #BackendEngineering"
     }
   ]
 }
