@@ -322,10 +322,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-07-Assigment/Study_Guide/00-index.html",
       "image_filename": "post15_sql_stored_procs.png",
       "image_prompt": "SQL Server Plan Cache, Parameter Sniffing, and AFTER vs INSTEAD OF Triggers.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "من أشهر أسباب بطء استعلامات SQL Server المفاجئ في بيئة الإنتاج مشكلة اسمها Parameter Sniffing، وفهمتها بعمق وأنا بذاكر الـ Stored Procedures وخطة التنفيذ.\n⠀\nلما الـ Stored Procedure يشتغل لأول مرة، محرك SQL Server بيبني خطة تنفيذ Execution Plan على مقاس أول قيمة اتبعتت له ويحفظها في الـ Plan Cache عشان يعيد استخدامها.\n⠀\nالكارثة بتحصل لو أول طلب كان لعميل عنده 5 فواتير بس فالمحرك يختار Index Seek، وبعدها ييجي طلب لعميل عنده مليون فاتورة فيجبره يشتغل بنفس الخطة القديمة ويدمر الأداء!\n⠀\nوفي نفس السيشن ركزت على فرق جوهري في الـ Triggers:\nالـ AFTER Trigger بيشتغل بعد كتابة التعديل فعلياً في سجل المعاملات، أما الـ INSTEAD OF Trigger فبيستبدل العملية الأصلية تماماً وده اللي بنحتاجه لو عايزين نعدل بيانات عبر Complex View بيجمع أكتر من جدول.\n⠀\nكود السيشن مع الدليل التفاعلي الكامل للـ Stored Procedures والـ Triggers في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SQLServer #DatabasePerformance #BackendEngineering #DotNet #TSQL"
+      "hashtags": "#SQLServer #DatabasePerformance #BackendEngineering #DotNet #TSQL",
+      "published_at": "2026-12-25T22:27:43",
+      "linkedin_post_id": "urn:li:share:7542325227528167424"
     },
     {
       "seq": 16,
