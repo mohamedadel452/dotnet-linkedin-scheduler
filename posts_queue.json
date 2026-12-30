@@ -322,10 +322,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-07-Assigment/Study_Guide/00-index.html",
       "image_filename": "post15_sql_stored_procs.png",
       "image_prompt": "SQL Server Plan Cache, Parameter Sniffing, and AFTER vs INSTEAD OF Triggers.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "من أشهر أسباب بطء استعلامات SQL Server المفاجئ في بيئة الإنتاج مشكلة اسمها Parameter Sniffing، وفهمتها بعمق وأنا بذاكر الـ Stored Procedures وخطة التنفيذ.\n⠀\nلما الـ Stored Procedure يشتغل لأول مرة، محرك SQL Server بيبني خطة تنفيذ Execution Plan على مقاس أول قيمة اتبعتت له ويحفظها في الـ Plan Cache عشان يعيد استخدامها.\n⠀\nالكارثة بتحصل لو أول طلب كان لعميل عنده 5 فواتير بس فالمحرك يختار Index Seek، وبعدها ييجي طلب لعميل عنده مليون فاتورة فيجبره يشتغل بنفس الخطة القديمة ويدمر الأداء!\n⠀\nوفي نفس السيشن ركزت على فرق جوهري في الـ Triggers:\nالـ AFTER Trigger بيشتغل بعد كتابة التعديل فعلياً في سجل المعاملات، أما الـ INSTEAD OF Trigger فبيستبدل العملية الأصلية تماماً وده اللي بنحتاجه لو عايزين نعدل بيانات عبر Complex View بيجمع أكتر من جدول.\n⠀\nكود السيشن مع الدليل التفاعلي الكامل للـ Stored Procedures والـ Triggers في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SQLServer #DatabasePerformance #BackendEngineering #DotNet #TSQL"
+      "hashtags": "#SQLServer #DatabasePerformance #BackendEngineering #DotNet #TSQL",
+      "published_at": "2026-12-25T22:27:43",
+      "linkedin_post_id": "urn:li:share:7542325227528167424"
     },
     {
       "seq": 16,
@@ -342,10 +344,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-08-Assigment/Study_Guide/00-index.html",
       "image_filename": "post16_sql_indexes_btree.png",
       "image_prompt": "SQL Server 8KB Pages, B-Tree Clustered vs Non-Clustered Covering Index with INCLUDE.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "فهم الفهارس في SQL Server بيبدأ لما تعرف إن أصغر وحدة قراءة وكتابة في المحرك هي صفحة حجمها 8 كيلوبايت، مش الصف الواحد!\n⠀\nفي الجدول اللي عليه Clustered Index، صفوف الجدول نفسها بتترتب فعلياً جوه شجرة الـ B-Tree، عشان كده مينفعش يكون عندك غير Clustered Index واحد بس لكل جدول.\n⠀\nلكن المشكلة اللي بتبطأ استعلامات كتير مع الـ Non-Clustered Index هي عملية اسمها Key Lookup:\nلما الاستعلام يلاقي الصف بسرعة في الفهرس الفرعي، بس يحتاج عمود تاني مش موجود جواه، بيضطر يرجع تاني للجدول الأساسي مع كل صف عشان يجيبه!\n⠀\nالحل الاحترافي هو الـ Covering Index باستخدام جملة INCLUDE؛ بنضيف الأعمدة المطلوبة في مستوى الأوراق الأخير فقط، فالمحرك يرد على الاستعلام بالكامل من الفهرس من غير ما يلمس الجدول الأساسي نهائياً.\n⠀\nسكربت التطبيق مع الشرح التفاعلي لتشريح صفحات الذاكرة والفهارس في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SQLServer #DatabaseIndexing #PerformanceTuning #Backend #DotNet"
+      "hashtags": "#SQLServer #DatabaseIndexing #PerformanceTuning #Backend #DotNet",
+      "published_at": "2026-12-28T20:27:41",
+      "linkedin_post_id": "urn:li:share:7543382183315427330"
     },
     {
       "seq": 17,
@@ -626,6 +630,26 @@
       "arabic_text": "وأنا بطبق 13 استعلام عملي بالـ LINQ في مشروع C# على بيانات منتجات وطلبات عملاء، ركزت على ثلاث تفاصيل تحت السطح بتفرق جداً في الأداء ونظافة الكود:\n⠀\nأولاً فخ الـ Deferred Execution: لما تكتب استعلام بـ Where أو Select، الاستعلام مش بيتنفذ في السطر ده خالص؛ هو بس بيبني خطة التنفيذ، وبيتكرر تنفيذه بالكامل في كل مرة تلف عليه أو تنادي Count! عشان كده لو هتعيد استخدام النتيجة لازم تحولها مرة واحدة بـ ToList.\n⠀\nثانياً تحويل الـ Compound from في الـ Query Syntax: لما نكتب جملتين from ورا بعض لتسطيح طلبات كل عميل، المترجم بيحولها تحت السطح لدالة SelectMany فبتفك التداخل في خطوة واحدة نظيفة من غير حلقات متداخلة.\n⠀\nثالثاً غلطة مشهورة في الترتيب: استدعاء OrderBy مرتين ورا بعض بيمسح الترتيب الأول تماماً! الترتيب الثانوي الصح لازم يكون بـ ThenBy مع تمرير StringComparer المناسب لتجنب فروق حالة الأحرف.\n⠀\nكود الـ 13 استعلام الكامل مع الدليل التفاعلي للـ LINQ (10 ملفات HTML) في الروابط دي:",
       "english_text": "",
       "hashtags": "#LINQ #CSharp #DotNet #Performance #BackendEngineering"
+    },
+    {
+      "seq": 31,
+      "day": 31,
+      "category": "course",
+      "slot": "evening",
+      "slot_label": "📅 مجدول: 2027-02-11T20:00",
+      "scheduled_at": "2027-02-11T20:00",
+      "auto_publish": true,
+      "id": "post-31-linq-session02-operators-internals",
+      "module": "LINQ • Session 02",
+      "title": "خفايا الـ LINQ Operators في C#: فرق TakeWhile عن Where، وسر سرعة Except، وفخ FirstOrDefault",
+      "repo_url": "https://github.com/mohamedadel452/LINQ-Session-02",
+      "live_guide_url": "https://mohamedadel452.github.io/LINQ-Session-02/Study_Guide/00-index.html",
+      "image_filename": "post31_linq_session02_operators.png",
+      "image_prompt": "LINQ Session 02 Operators: TakeWhile vs Where, HashSet Except, ToDictionary O(1) Lookup & FirstOrDefault.",
+      "status": "pending",
+      "arabic_text": "وأنا بطبق 21 استعلام عملي في المرحلة التانية من الـ LINQ في لغة C# على الـ Partitioning والـ Grouping والـ Set Operators، فيه ثلاث تفاصيل دقيقة تحت السطح بيفرقوا جداً في الشغل الفعلي:\n⠀\nأولاً الفرق بين TakeWhile و Where: دالة Where بتفحص القائمة كلها من أولها لآخرها، أما TakeWhile فبتوقف فور ما تقابل أول عنصر يكسر الشرط وتتجاهل باقي القائمة تماماً! عشان كده لو القائمة مش مترتبة الأول بـ OrderBy هتضيع منك عناصر سليمة.\n⠀\nثانياً سرعة عمليات المجموعات زي Except و Distinct: الدوت نت مش بيلف حلقة جوه حلقة، بل بيبني داخلياً HashSet مؤقت بيحسب الفرق في خطوة سريعة جداً مع إمكانية تمرير StringComparer لتجاهل حالة الأحرف.\n⠀\nثالثاً لما تحتاج تبحث عن عناصر بالـ ID أكتر من مرة، حول القائمة مرة واحدة لـ Dictionary باستخدام ToDictionary واستخدم TryGetValue عشان البحث يبقى فوري بدل تكرار FirstOrDefault على القائمة كلها في كل مرة.\n⠀\nكود الـ 21 استعلام الكامل مع الدليل التفاعلي للـ LINQ (11 ملف HTML) في الروابط دي:",
+      "english_text": "",
+      "hashtags": "#LINQ #CSharp #DotNet #Performance #CleanCode #BackendEngineering"
     }
   ]
 }
