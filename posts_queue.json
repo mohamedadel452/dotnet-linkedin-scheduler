@@ -366,10 +366,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-09-Assigment/Study_Guide/00-index.html",
       "image_filename": "post17_sql_transactions_acid.png",
       "image_prompt": "SQL Server Transactions, XACT_STATE(), Isolation Levels, and Indexed Views with SCHEMABINDING.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "وأنا بطبق 21 استعلام عملي على قاعدة بيانات مستشفى في SQL Server للـ Views والـ Transactions، فيه ثلاث تفاصيل هندسية مهمة جداً بتفرق في الإنتاج:\n⠀\nأولاً في الـ Indexed Views: الـ View العادي مجرد استعلام محفوظ ومش بيخزن داتا على الهارد، لكن لما تنشئ عليه Unique Clustered Index بيتحول لجدول فعلي متخزن ومحدث تلقائياً!\n⠀\nالسر هنا إن SQL Server بيرفض تماماً استخدام COUNT العادية جوه Indexed View مجمّع وبيجبرك تستخدم COUNT_BIG مع SCHEMABINDING؛ لأن الدالة دي بترجع نوع bigint بيضمن عدم حدوث Overflow مع المليارات، وكمان SCHEMABINDING بتمنع أي حد يعدل الجداول الأساسية ويكسر الـ View.\n⠀\nثانياً في المعاملات: استخدام SAVE TRANSACTION بيسمحلك تعمل تراجع جزئي عن خطوة واحدة بس جوه نفس المعاملة من غير ما تلغي الخطوات السليمة اللي قبلها، ومع بلوك TRY و CATCH وفحص حالة المعاملة بتحمي الداتابيز من الأقفال المعلقة.\n⠀\nكود الحلول الكامل (21 سؤال في ملفين SQL) مع الدليل التفاعلي في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SQLServer #Transactions #ACID #BackendDevelopment #DotNet"
+      "hashtags": "#SQLServer #Transactions #ACID #BackendDevelopment #DotNet",
+      "published_at": "2026-12-30T20:38:22",
+      "linkedin_post_id": "urn:li:share:7544109649650716672"
     },
     {
       "seq": 18,
