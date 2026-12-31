@@ -432,10 +432,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-13-NoSQL/Study_Guide/00-index.html",
       "image_filename": "post20_nosql_pacelc.png",
       "image_prompt": "SQL vs NoSQL, CAP & PACELC Theorems, and Embedding vs Referencing.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "اختيار قاعدة بيانات NoSQL مش معناه إن SQL قديم أو بطيء، الفكرة كلها في طبيعة البيانات وطريقة الاستعلام عنها.\n⠀\nكلنا بنسمع عن نظرية CAP اللي بتقول لو حصل انقطاع في الشبكة بين السيرفرات لازم تختار بين التناسق الفوري أو الإتاحة المستمرة، لكن نظرية PACELC بتكمل الصورة وتقولك: حتى لو الشبكة سليمة مفيش انقطاع، إنت لسه مضطر توازن بين سرعة الاستجابة Latency وبين التناسق Consistency!\n⠀\nوفي تصميم البيانات داخل قواعد المستندات زي MongoDB، القرار الأهم هو: هل ندمج البيانات الفرعية جوه نفس المستند Embedding ولا نربطها بمرجع Referencing؟\n⠀\nالقاعدة الذهبية: لو البيانات بتتقرأ مع بعض دايماً ومحدودة الحجم، ادمجها عشان تجيبها في قراءة واحدة، أما لو بتنمو بشكل مفتوح زي التعليقات، افصلها عشان متضربش حد حجم المستند.\n⠀\nالدليل التفاعلي الكامل لأساسيات الـ NoSQL ونمذجة البيانات في الروابط دي:",
       "english_text": "",
-      "hashtags": "#NoSQL #SystemDesign #CAPTheorem #DatabaseArchitecture #Backend"
+      "hashtags": "#NoSQL #SystemDesign #CAPTheorem #DatabaseArchitecture #Backend",
+      "published_at": "2026-12-31T17:34:33",
+      "linkedin_post_id": "urn:li:share:7544425777522540544"
     },
     {
       "seq": 21,
