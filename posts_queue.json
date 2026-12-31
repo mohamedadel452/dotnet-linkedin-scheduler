@@ -388,10 +388,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-11-Backup-Restore/Study_Guide/00-index.html",
       "image_filename": "post18_sql_backup_pitr.png",
       "image_prompt": "SQL Server Backup & Restore: Full, Differential, Log LSN Chain and Point-in-Time Recovery.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "لو حد عمل DELETE لجدول مهم في قاعدة البيانات من غير شرط WHERE الساعة 3:14 عصراً، إزاي بتنقذ الموقف من غير ما تخسر شغل اليوم كله؟\n⠀\nالسر كله في استراتيجية الـ Backup ومفهومين أساسيين في هندسة الأنظمة:\n• مؤشر RPO: أقصى مدة بيانات مسموح للبيزنس يخسرها لو حصلت كارثة.\n• مؤشر RTO: أقصى وقت مسموح فيه إن السيستم يفضل واقع لحد ما يرجع يشتغل.\n⠀\nلما قاعدة البيانات تكون على نظام Full Recovery Model، كل عملية بتتكتب في سجل المعاملات برقم تسلسلي متصل اسمه LSN.\n⠀\nوقتها بنقدر ناخد نسخة سريعة من آخر جزء في السجل Tail-Log Backup، ونعمل استرجاع للنسخة الكاملة ثم التفاضلية ثم سجلات التغييرات مع أمر STOPAT لتوقيف الاسترجاع عند الساعة 3:13 قبل لحظة الخطأ مباشرة!\n⠀\nالدليل التفاعلي الكامل لاستراتيجيات الـ Backup والاسترجاع بالثانية في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SQLServer #DatabaseAdmin #BackupAndRestore #SystemDesign #Backend"
+      "hashtags": "#SQLServer #DatabaseAdmin #BackupAndRestore #SystemDesign #Backend",
+      "published_at": "2026-12-31T02:16:43",
+      "linkedin_post_id": "urn:li:share:7544194796853067776"
     },
     {
       "seq": 19,
