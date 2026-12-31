@@ -410,10 +410,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-12-Scaling/Study_Guide/00-index.html",
       "image_filename": "post19_db_scaling_cqrs.png",
       "image_prompt": "Database Scaling: Read Replicas, Caching, Table Partitioning, Sharding and CQRS.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "لما قاعدة البيانات تبدأ تختنق مع زيادة عدد المستخدمين، الحل مش دايماً إنك تزود رامات السيرفر وخلاص لأن التوسع الرأسي له سقف مادي وتكلفة بتتضاعف بسرعة.\n⠀\nفي هندسة قواعد البيانات بنفرق بين توسيع القراءة وتوسيع الكتابة:\n• لو المشكلة في ضغط القراءة، بنستخدم طبقة Caching زي Redis، أو نضيف Read Replicas تشيل استعلامات التقارير بعيداً عن السيرفر الرئيسي، مع مراعاة إن في تأخير بسيط في المزامنة اسمه Replication Lag.\n• أما لو جدول واحد كبر لمئات الملايين من الصفوف على نفس السيرفر، بنطبق Table Partitioning لتقسيمه منطقياً حسب التاريخ.\n• ولو ضغط الكتابة نفسه عدى قدرة سيرفر واحد، هنا بس بنلجأ للـ Sharding لتوزيع البيانات على عدة سيرفرات مستقلة، أو نفصل نموذج القراءة عن الكتابة باستخدام نمط CQRS.\n⠀\nالدليل التفاعلي الكامل لمعمارية توسيع قواعد البيانات في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SystemDesign #DatabaseScaling #CQRS #Sharding #BackendArchitecture"
+      "hashtags": "#SystemDesign #DatabaseScaling #CQRS #Sharding #BackendArchitecture",
+      "published_at": "2026-12-31T09:00:24",
+      "linkedin_post_id": "urn:li:share:7544296386826104832"
     },
     {
       "seq": 20,
