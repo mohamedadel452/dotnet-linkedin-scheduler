@@ -454,10 +454,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-14-FullText-Search/Study_Guide/00-index.html",
       "image_filename": "post21_sql_fulltext.png",
       "image_prompt": "Why LIKE '%term%' fails B-Tree Indexes vs SQL Server Full-Text Search Inverted Index.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "من أكتر الاستعلامات اللي بتخلي السيرفر يعلق لما عدد الصفوف يزيد هي البحث جوه النصوص الطويلة باستخدام LIKE مع علامة نسبة مئوية في أول الكلمة.\n⠀\nالسبب الهندسي بسيط: فهرس الـ B-Tree مرتب أبجدياً من أول حرف في الكلمة، فلما تبدأ البحث بعلامة مفتوحة، المحرك مش بيقدر يستخدم الفهرس وبيضطر يقرأ الجدول كله صف صف من أوله لآخره!\n⠀\nعشان كده SQL Server بيوفر محرك Full-Text Search مبني على فهرس معكوس Inverted Index:\nبيكسر النصوص لكلمات أساسية عبر Word Breakers، ويشيل الكلمات الزائدة عن طريق الـ Stoplist، ويسمحلك تبحث بمعاني ومشتقات الكلمة وترتب النتائج حسب درجة التطابق باستخدام دالة CONTAINSTABLE بسرعة فائقة.\n⠀\nالدليل التفاعلي الكامل لمعمارية الـ Full-Text Search في الروابط دي:",
       "english_text": "",
-      "hashtags": "#SQLServer #FullTextSearch #SearchEngineering #Backend #DotNet"
+      "hashtags": "#SQLServer #FullTextSearch #SearchEngineering #Backend #DotNet",
+      "published_at": "2026-12-31T23:41:15",
+      "linkedin_post_id": "urn:li:share:7544518060645347330"
     },
     {
       "seq": 22,
