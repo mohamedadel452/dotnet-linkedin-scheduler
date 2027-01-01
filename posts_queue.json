@@ -498,10 +498,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-16-Vector-Search/Study_Guide/00-index.html",
       "image_filename": "post23_vector_hybrid_rag.png",
       "image_prompt": "Semantic Search, Embeddings, HNSW/DiskANN Vector Indexes, Hybrid Search with RRF and RAG in .NET.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "البحث النصي التقليدي ممتاز لما اليوزر يكتب نفس الكلمة بالظبط، لكن لو بحث عن (عطل في شاشة الدخول) والوثيقة مكتوب فيها (مشكلة في المصادقة)، البحث الكلاسيكي هيرجع صفر نتائج!\n⠀\nهنا بييجي دور البحث الدلالي Semantic Search: بنحول النصوص لمصفوفات أرقام اسمها Embeddings بتمثل المعنى في فضاء متعدد الأبعاد، ونقيس القرب بينهم بـ Cosine Similarity باستخدام فهارس سريعة زي HNSW و DiskANN وحتى دعم نوع VECTOR الجديد في SQL Server 2025.\n⠀\nوالحل الأقوى في الأنظمة الإنتاجية حالياً هو الـ Hybrid Search:\nبندمج نتائج البحث الكلاسيكي BM25 (عشان يمسك أكواد المنتجات والأسماء الحرفية بدقة) مع نتائج البحث المتجه Vector Search (عشان يفهم المعنى)، ونرتب النتيجة النهائية بخوارزمية Reciprocal Rank Fusion لبناء أنظمة RAG دقيقة في الدوت نت.\n⠀\nالدليل التفاعلي الكامل للبحث الدلالي وقواعد البيانات المتجهة والـ RAG في الروابط دي:",
       "english_text": "",
-      "hashtags": "#VectorDatabase #SemanticSearch #RAG #DotNet #SQLServer #AIEngineering"
+      "hashtags": "#VectorDatabase #SemanticSearch #RAG #DotNet #SQLServer #AIEngineering",
+      "published_at": "2027-01-01T11:59:29",
+      "linkedin_post_id": "urn:li:share:7544703842769084416"
     },
     {
       "seq": 24,
