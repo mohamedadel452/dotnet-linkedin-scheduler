@@ -476,10 +476,12 @@
       "live_guide_url": "https://mohamedadel452.github.io/Database-Session-15-Elasticsearch/Study_Guide/00-index.html",
       "image_filename": "post22_elasticsearch_prod.png",
       "image_prompt": "Elasticsearch BM25, Filter Context Caching, search_after pagination, and Zero-Downtime Aliases.",
-      "status": "pending",
+      "status": "published",
       "arabic_text": "وأنا بدرس معمارية Elasticsearch وطريقة ربطه بمشاريع الدوت نت في بيئة الإنتاج، وقفت عند ثلاث تفاصيل بتفرق جداً في الأداء والاستقرار:\n⠀\nأولاً: في الـ Query DSL، دايماً حط الشروط الثابتة زي القسم أو السعر جوه بلوك filter مش must؛ لأن بلوك filter بيتجاهل حساب معادلة الترتيب BM25 وبيتحفظ تلقائياً في الكاش!\n⠀\nثانياً: تجنب استخدام التصفح العميق بـ from و size مع الصفحات البعيدة لأنه بيضطر يجمع ويرتب كل الصفوف السابقة من كل الـ Shards، والبديل السريع هو search_after.\n⠀\nثالثاً: اربط تطبيق الدوت نت دايماً بـ Index Alias مش باسم الفهرس المباشر، عشان لما تحتاج تغير الـ Mapping وتعيد الفهرسة، تبدل المؤشر في لحظة من غير ثانية توقف واحدة Zero Downtime!\n⠀\nالدليل التفاعلي الكامل لمعمارية Elasticsearch وربطه بالدوت نت في الروابط دي:",
       "english_text": "",
-      "hashtags": "#Elasticsearch #SearchArchitecture #DotNet #SystemDesign #Backend"
+      "hashtags": "#Elasticsearch #SearchArchitecture #DotNet #SystemDesign #Backend",
+      "published_at": "2027-01-01T04:22:23",
+      "linkedin_post_id": "urn:li:share:7544588809322196992"
     },
     {
       "seq": 23,
